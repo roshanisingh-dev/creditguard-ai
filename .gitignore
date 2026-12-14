@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CreditGuard AI dataset & large model artifacts
+data/*
+!data/README.md
+artifacts/*.joblib
+artifacts/*.pkl
+artifacts/*.onnx
