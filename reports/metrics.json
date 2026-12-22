@@ -2,169 +2,169 @@
   "best_model_name": "lightgbm",
   "validation_metrics": {
     "logistic_regression": {
-      "roc_auc": 0.7574772616842429,
-      "pr_auc": 0.5912012670768567,
-      "brier_score": 0.14997113784169483,
-      "log_loss": 0.4641532466168329,
-      "precision": 0.8533957845433255,
-      "recall": 0.22149731536825043,
-      "f1": 0.35170916110351486,
+      "roc_auc": 0.7072533542345621,
+      "pr_auc": 0.44706365068139636,
+      "brier_score": 0.171231433776192,
+      "log_loss": 0.5195067534884363,
+      "precision": 0.6252483772685123,
+      "recall": 0.09563367439975687,
+      "f1": 0.16589343455644595,
       "threshold": 0.5,
-      "tp": 10932,
-      "fp": 1878,
-      "tn": 144313,
-      "fn": 38423,
-      "expected_cost": 1930540000.0
+      "tp": 4720,
+      "fp": 2829,
+      "tn": 143362,
+      "fn": 44635,
+      "expected_cost": 2245895000.0
     },
     "random_forest": {
-      "roc_auc": 0.7541187379123369,
-      "pr_auc": 0.5907368833378202,
-      "brier_score": 0.14926704957936823,
-      "log_loss": 0.4637127618611482,
-      "precision": 0.8126141977397306,
-      "recall": 0.24329855131192382,
-      "f1": 0.3744776398677727,
+      "roc_auc": 0.7040887892555059,
+      "pr_auc": 0.44099911031521055,
+      "brier_score": 0.169669785318993,
+      "log_loss": 0.5136206988177516,
+      "precision": 0.5924524221453287,
+      "recall": 0.11101205551615845,
+      "f1": 0.1869870143166732,
       "threshold": 0.5,
-      "tp": 12008,
-      "fp": 2769,
-      "tn": 143422,
-      "fn": 37347,
-      "expected_cost": 1881195000.0
+      "tp": 5479,
+      "fp": 3769,
+      "tn": 142422,
+      "fn": 43876,
+      "expected_cost": 2212645000.0
     },
     "lightgbm": {
-      "roc_auc": 0.7650741893448102,
-      "pr_auc": 0.6016650170160749,
-      "brier_score": 0.14741768763415555,
-      "log_loss": 0.45583795358488216,
-      "precision": 0.8032312049433573,
-      "recall": 0.25284165738020464,
-      "f1": 0.3846141991955741,
+      "roc_auc": 0.7174886644939036,
+      "pr_auc": 0.4681956177596391,
+      "brier_score": 0.16734280071971272,
+      "log_loss": 0.5081561658816799,
+      "precision": 0.60968470352095,
+      "recall": 0.14770539965555668,
+      "f1": 0.2378001043841336,
       "threshold": 0.5,
-      "tp": 12479,
-      "fp": 3057,
-      "tn": 143134,
-      "fn": 36876,
-      "expected_cost": 1859085000.0
+      "tp": 7290,
+      "fp": 4667,
+      "tn": 141524,
+      "fn": 42065,
+      "expected_cost": 2126585000.0
     }
   },
   "selected_validation_metrics": {
-    "roc_auc": 0.7650741893448102,
-    "pr_auc": 0.6016650170160749,
-    "brier_score": 0.14741768763415555,
-    "log_loss": 0.45583795358488216,
-    "precision": 0.8032312049433573,
-    "recall": 0.25284165738020464,
-    "f1": 0.3846141991955741,
+    "roc_auc": 0.7174886644939036,
+    "pr_auc": 0.4681956177596391,
+    "brier_score": 0.16734280071971272,
+    "log_loss": 0.5081561658816799,
+    "precision": 0.60968470352095,
+    "recall": 0.14770539965555668,
+    "f1": 0.2378001043841336,
     "threshold": 0.5,
-    "tp": 12479,
-    "fp": 3057,
-    "tn": 143134,
-    "fn": 36876,
-    "expected_cost": 1859085000.0
+    "tp": 7290,
+    "fp": 4667,
+    "tn": 141524,
+    "fn": 42065,
+    "expected_cost": 2126585000.0
   },
   "threshold_tuning": {
-    "optimal_threshold": 0.09,
-    "optimal_cost": 669290000.0,
-    "default_threshold_0_5_cost": 1821945000.0,
-    "cost_savings": 1152655000.0,
-    "tp": 47606,
-    "fp": 116368,
-    "tn": 29823,
-    "fn": 1749
+    "optimal_threshold": 0.095,
+    "optimal_cost": 686030000.0,
+    "default_threshold_0_5_cost": 2071250000.0,
+    "cost_savings": 1385220000.0,
+    "tp": 47803,
+    "fp": 121686,
+    "tn": 24505,
+    "fn": 1552
   },
-  "optimal_threshold": 0.09,
+  "optimal_threshold": 0.095,
   "test_metrics": {
     "threshold_0_5": {
-      "roc_auc": 0.746753750106088,
-      "pr_auc": 0.49755877722063585,
-      "brier_score": 0.1384479648300704,
-      "log_loss": 0.4344278531754047,
-      "precision": 0.6724941724941725,
-      "recall": 0.1973372419689752,
-      "f1": 0.30513532400324855,
+      "roc_auc": 0.7195324955602376,
+      "pr_auc": 0.4041291447502321,
+      "brier_score": 0.14943742095770407,
+      "log_loss": 0.4634741933050728,
+      "precision": 0.5182323110359817,
+      "recall": 0.1572737266397948,
+      "f1": 0.24131339255594286,
       "threshold": 0.5,
-      "tp": 8078,
-      "fp": 3934,
-      "tn": 150677,
-      "fn": 32857,
-      "expected_cost": 1662520000.0
+      "tp": 6438,
+      "fp": 5985,
+      "tn": 148626,
+      "fn": 34497,
+      "expected_cost": 1754775000.0
     },
     "optimal_threshold": {
-      "roc_auc": 0.746753750106088,
-      "pr_auc": 0.49755877722063585,
-      "brier_score": 0.1384479648300704,
-      "log_loss": 0.4344278531754047,
-      "precision": 0.2478479809976247,
-      "recall": 0.9558812751923782,
-      "f1": 0.3936321110608118,
-      "threshold": 0.09,
-      "tp": 39129,
-      "fp": 118746,
-      "tn": 35865,
-      "fn": 1806,
-      "expected_cost": 684030000.0
+      "roc_auc": 0.7195324955602376,
+      "pr_auc": 0.4041291447502321,
+      "brier_score": 0.14943742095770407,
+      "log_loss": 0.4634741933050728,
+      "precision": 0.24106218964873288,
+      "recall": 0.9617930866007084,
+      "f1": 0.3855026486110703,
+      "threshold": 0.095,
+      "tp": 39371,
+      "fp": 123952,
+      "tn": 30659,
+      "fn": 1564,
+      "expected_cost": 697960000.0
     }
   },
   "shap_top_features": [
     {
       "feature": "int_rate",
-      "mean_abs_shap": 0.4120499717170613
-    },
-    {
-      "feature": "debt_settlement_flag_date_MISSING",
-      "mean_abs_shap": 0.29913623981879023
+      "mean_abs_shap": 0.385988723308767
     },
     {
       "feature": "term_ 36 months",
-      "mean_abs_shap": 0.18798243434283482
+      "mean_abs_shap": 0.20471536791092645
     },
     {
       "feature": "acc_open_past_24mths",
-      "mean_abs_shap": 0.11468877352547983
-    },
-    {
-      "feature": "loan_to_income",
-      "mean_abs_shap": 0.09016852341559653
+      "mean_abs_shap": 0.11959360861469219
     },
     {
       "feature": "dti",
-      "mean_abs_shap": 0.08528312752597098
+      "mean_abs_shap": 0.1043924793946937
+    },
+    {
+      "feature": "loan_to_income",
+      "mean_abs_shap": 0.09452808212138945
     },
     {
       "feature": "grade_A",
-      "mean_abs_shap": 0.06289250597635977
+      "mean_abs_shap": 0.07405372083477829
     },
     {
       "feature": "home_ownership_RENT",
-      "mean_abs_shap": 0.06204623086793941
-    },
-    {
-      "feature": "mo_sin_old_rev_tl_op",
-      "mean_abs_shap": 0.052616855401332034
+      "mean_abs_shap": 0.05701625511710706
     },
     {
       "feature": "avg_cur_bal",
-      "mean_abs_shap": 0.04955816418767553
-    },
-    {
-      "feature": "grade_B",
-      "mean_abs_shap": 0.049327955332699125
-    },
-    {
-      "feature": "percent_bc_gt_75",
-      "mean_abs_shap": 0.04618249919847546
+      "mean_abs_shap": 0.049123886398965935
     },
     {
       "feature": "total_bc_limit",
-      "mean_abs_shap": 0.044805688649189226
+      "mean_abs_shap": 0.04906242110893686
     },
     {
-      "feature": "mort_acc",
-      "mean_abs_shap": 0.04188961559736523
+      "feature": "grade_B",
+      "mean_abs_shap": 0.048178173163100114
+    },
+    {
+      "feature": "percent_bc_gt_75",
+      "mean_abs_shap": 0.04726614483382434
+    },
+    {
+      "feature": "mo_sin_old_rev_tl_op",
+      "mean_abs_shap": 0.04601972566518937
     },
     {
       "feature": "emp_length_MISSING",
-      "mean_abs_shap": 0.040311461394061304
+      "mean_abs_shap": 0.0413769691522136
+    },
+    {
+      "feature": "sub_grade_infrequent_sklearn",
+      "mean_abs_shap": 0.03941218996340256
+    },
+    {
+      "feature": "mort_acc",
+      "mean_abs_shap": 0.039108363881018356
     }
   ],
   "feature_names": [
@@ -257,12 +257,7 @@
     "sec_app_collections_12_mths_ex_med",
     "sec_app_mths_since_last_major_derog",
     "deferral_term",
-    "hardship_amount",
-    "hardship_length",
-    "hardship_dpd",
     "orig_projected_additional_accrued_interest",
-    "hardship_payoff_balance_amount",
-    "hardship_last_payment_amount",
     "loan_to_income",
     "engineered_dti",
     "engineered_credit_util",
@@ -357,62 +352,6 @@
     "application_type_Joint App",
     "verification_status_joint_MISSING",
     "verification_status_joint_Not Verified",
-    "hardship_flag_N",
-    "hardship_type_INTEREST ONLY-3 MONTHS DEFERRAL",
-    "hardship_type_MISSING",
-    "hardship_reason_DISABILITY",
-    "hardship_reason_DIVORCE",
-    "hardship_reason_EXCESSIVE_OBLIGATIONS",
-    "hardship_reason_FAMILY_DEATH",
-    "hardship_reason_INCOME_CURTAILMENT",
-    "hardship_reason_MEDICAL",
-    "hardship_reason_MISSING",
-    "hardship_reason_NATURAL_DISASTER",
-    "hardship_reason_REDUCED_HOURS",
-    "hardship_reason_UNEMPLOYMENT",
-    "hardship_status_BROKEN",
-    "hardship_status_COMPLETED",
-    "hardship_status_MISSING",
-    "hardship_start_date_Apr-2018",
-    "hardship_start_date_Aug-2017",
-    "hardship_start_date_Aug-2018",
-    "hardship_start_date_Dec-2017",
-    "hardship_start_date_Feb-2018",
-    "hardship_start_date_Jan-2018",
-    "hardship_start_date_Jul-2017",
-    "hardship_start_date_Jul-2018",
-    "hardship_start_date_Jun-2017",
-    "hardship_start_date_Jun-2018",
-    "hardship_start_date_MISSING",
-    "hardship_start_date_Mar-2018",
-    "hardship_start_date_May-2017",
-    "hardship_start_date_May-2018",
-    "hardship_start_date_Nov-2017",
-    "hardship_start_date_Oct-2017",
-    "hardship_start_date_Oct-2018",
-    "hardship_start_date_Sep-2017",
-    "hardship_start_date_Sep-2018",
-    "hardship_start_date_infrequent_sklearn",
-    "hardship_end_date_Apr-2018",
-    "hardship_end_date_Aug-2017",
-    "hardship_end_date_Aug-2018",
-    "hardship_end_date_Dec-2017",
-    "hardship_end_date_Feb-2018",
-    "hardship_end_date_Jan-2018",
-    "hardship_end_date_Jul-2017",
-    "hardship_end_date_Jul-2018",
-    "hardship_end_date_Jun-2017",
-    "hardship_end_date_Jun-2018",
-    "hardship_end_date_MISSING",
-    "hardship_end_date_Mar-2018",
-    "hardship_end_date_May-2018",
-    "hardship_end_date_Nov-2017",
-    "hardship_end_date_Nov-2018",
-    "hardship_end_date_Oct-2017",
-    "hardship_end_date_Oct-2018",
-    "hardship_end_date_Sep-2017",
-    "hardship_end_date_Sep-2018",
-    "hardship_end_date_infrequent_sklearn",
     "payment_plan_start_date_Apr-2018",
     "payment_plan_start_date_Aug-2017",
     "payment_plan_start_date_Aug-2018",
@@ -433,33 +372,8 @@
     "payment_plan_start_date_Sep-2017",
     "payment_plan_start_date_Sep-2018",
     "payment_plan_start_date_infrequent_sklearn",
-    "hardship_loan_status_Current",
-    "hardship_loan_status_In Grace Period",
-    "hardship_loan_status_Late (16-30 days)",
-    "hardship_loan_status_Late (31-120 days)",
-    "hardship_loan_status_MISSING",
     "disbursement_method_Cash",
-    "disbursement_method_DirectPay",
-    "debt_settlement_flag_date_Apr-2017",
-    "debt_settlement_flag_date_Apr-2018",
-    "debt_settlement_flag_date_Aug-2018",
-    "debt_settlement_flag_date_Dec-2018",
-    "debt_settlement_flag_date_Feb-2018",
-    "debt_settlement_flag_date_Feb-2019",
-    "debt_settlement_flag_date_Jan-2018",
-    "debt_settlement_flag_date_Jan-2019",
-    "debt_settlement_flag_date_Jul-2018",
-    "debt_settlement_flag_date_Jun-2017",
-    "debt_settlement_flag_date_Jun-2018",
-    "debt_settlement_flag_date_MISSING",
-    "debt_settlement_flag_date_Mar-2018",
-    "debt_settlement_flag_date_May-2018",
-    "debt_settlement_flag_date_Nov-2017",
-    "debt_settlement_flag_date_Nov-2018",
-    "debt_settlement_flag_date_Oct-2018",
-    "debt_settlement_flag_date_Sep-2017",
-    "debt_settlement_flag_date_Sep-2018",
-    "debt_settlement_flag_date_infrequent_sklearn"
+    "disbursement_method_DirectPay"
   ],
   "numeric_cols": [
     "id",
@@ -551,12 +465,7 @@
     "sec_app_collections_12_mths_ex_med",
     "sec_app_mths_since_last_major_derog",
     "deferral_term",
-    "hardship_amount",
-    "hardship_length",
-    "hardship_dpd",
     "orig_projected_additional_accrued_interest",
-    "hardship_payoff_balance_amount",
-    "hardship_last_payment_amount",
     "loan_to_income",
     "engineered_dti",
     "engineered_credit_util"
@@ -574,15 +483,7 @@
     "initial_list_status",
     "application_type",
     "verification_status_joint",
-    "hardship_flag",
-    "hardship_type",
-    "hardship_reason",
-    "hardship_status",
-    "hardship_start_date",
-    "hardship_end_date",
     "payment_plan_start_date",
-    "hardship_loan_status",
-    "disbursement_method",
-    "debt_settlement_flag_date"
+    "disbursement_method"
   ]
 }

@@ -32,6 +32,27 @@ NON_FEATURE_COLS: frozenset[str] = frozenset(
     }
 )
 
+# Post-origination / outcome columns that leak future repayment or default state.
+LEAKAGE_PREFIXES: tuple[str, ...] = (
+    "hardship_",
+    "debt_settlement_",
+    "settlement_",
+)
+
+LEAKAGE_COLS: frozenset[str] = frozenset(
+    {
+        "recoveries",
+        "collection_recovery_fee",
+        "last_pymnt_d",
+        "last_pymnt_amnt",
+        "next_pymnt_d",
+        "last_credit_pull_d",
+        "total_rec_prncp",
+        "total_rec_int",
+        "total_rec_late_fee",
+    }
+)
+
 # Ratios above this are treated as data errors, not real values.
 RATIO_UPPER_BOUND: float = 10.0
 
@@ -41,6 +62,11 @@ ENGINEERED_COLS: tuple[str, ...] = (
     "engineered_dti",
     "engineered_credit_util",
 )
+
+
+def _is_leakage_col(col: str) -> bool:
+    """Return True if a column represents post-origination or leakage data."""
+    return col in LEAKAGE_COLS or col.startswith(LEAKAGE_PREFIXES)
 
 
 def _to_numeric(series: pd.Series) -> pd.Series:
@@ -155,7 +181,7 @@ def build_preprocessor(
     numeric_cols: list[str] = []
     categorical_cols: list[str] = []
     for col in engineered.columns:
-        if col in NON_FEATURE_COLS:
+        if col in NON_FEATURE_COLS or _is_leakage_col(col):
             continue
         series = engineered[col]
         if is_numeric_dtype(series) or is_bool_dtype(series):
@@ -165,9 +191,21 @@ def build_preprocessor(
         ):
             categorical_cols.append(col)
 
-    numeric_inputs = [col for col in numeric_cols if col in X_train.columns]
-    categorical_inputs = [col for col in categorical_cols if col in X_train.columns]
-    numeric_inputs += [col for col in PERCENT_COLS if col in X_train.columns]
+    numeric_inputs = [
+        col
+        for col in numeric_cols
+        if col in X_train.columns and not _is_leakage_col(col)
+    ]
+    categorical_inputs = [
+        col
+        for col in categorical_cols
+        if col in X_train.columns and not _is_leakage_col(col)
+    ]
+    numeric_inputs += [
+        col
+        for col in PERCENT_COLS
+        if col in X_train.columns and not _is_leakage_col(col)
+    ]
     numeric_inputs = list(dict.fromkeys(numeric_inputs))
 
     numeric_pipeline = Pipeline(
