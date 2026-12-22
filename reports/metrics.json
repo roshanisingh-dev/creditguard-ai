@@ -2,169 +2,169 @@
   "best_model_name": "lightgbm",
   "validation_metrics": {
     "logistic_regression": {
-      "roc_auc": 0.7072533542345621,
-      "pr_auc": 0.44706365068139636,
-      "brier_score": 0.171231433776192,
-      "log_loss": 0.5195067534884363,
-      "precision": 0.6252483772685123,
-      "recall": 0.09563367439975687,
-      "f1": 0.16589343455644595,
+      "roc_auc": 0.7010122277969288,
+      "pr_auc": 0.4273790362459388,
+      "brier_score": 0.1731556228016192,
+      "log_loss": 0.5240882348388958,
+      "precision": 0.5841584158415841,
+      "recall": 0.0824840441697903,
+      "f1": 0.14455649456714723,
       "threshold": 0.5,
-      "tp": 4720,
-      "fp": 2829,
-      "tn": 143362,
-      "fn": 44635,
-      "expected_cost": 2245895000.0
+      "tp": 4071,
+      "fp": 2898,
+      "tn": 143293,
+      "fn": 45284,
+      "expected_cost": 2278690000.0
     },
     "random_forest": {
-      "roc_auc": 0.7040887892555059,
-      "pr_auc": 0.44099911031521055,
-      "brier_score": 0.169669785318993,
-      "log_loss": 0.5136206988177516,
-      "precision": 0.5924524221453287,
-      "recall": 0.11101205551615845,
-      "f1": 0.1869870143166732,
+      "roc_auc": 0.6988026194030941,
+      "pr_auc": 0.43055591091045925,
+      "brier_score": 0.17084301363442542,
+      "log_loss": 0.5163609708869412,
+      "precision": 0.5783305693753455,
+      "recall": 0.10598723533583224,
+      "f1": 0.17914383561643835,
       "threshold": 0.5,
-      "tp": 5479,
-      "fp": 3769,
-      "tn": 142422,
-      "fn": 43876,
-      "expected_cost": 2212645000.0
+      "tp": 5231,
+      "fp": 3814,
+      "tn": 142377,
+      "fn": 44124,
+      "expected_cost": 2225270000.0
     },
     "lightgbm": {
-      "roc_auc": 0.7174886644939036,
-      "pr_auc": 0.4681956177596391,
-      "brier_score": 0.16734280071971272,
-      "log_loss": 0.5081561658816799,
-      "precision": 0.60968470352095,
-      "recall": 0.14770539965555668,
-      "f1": 0.2378001043841336,
+      "roc_auc": 0.7113209408490346,
+      "pr_auc": 0.4461841763649333,
+      "brier_score": 0.16944479372886292,
+      "log_loss": 0.5130990220918287,
+      "precision": 0.580458233039137,
+      "recall": 0.1319217911052578,
+      "f1": 0.21498382090734994,
       "threshold": 0.5,
-      "tp": 7290,
-      "fp": 4667,
-      "tn": 141524,
-      "fn": 42065,
-      "expected_cost": 2126585000.0
+      "tp": 6511,
+      "fp": 4706,
+      "tn": 141485,
+      "fn": 42844,
+      "expected_cost": 2165730000.0
     }
   },
   "selected_validation_metrics": {
-    "roc_auc": 0.7174886644939036,
-    "pr_auc": 0.4681956177596391,
-    "brier_score": 0.16734280071971272,
-    "log_loss": 0.5081561658816799,
-    "precision": 0.60968470352095,
-    "recall": 0.14770539965555668,
-    "f1": 0.2378001043841336,
+    "roc_auc": 0.7113209408490346,
+    "pr_auc": 0.4461841763649333,
+    "brier_score": 0.16944479372886292,
+    "log_loss": 0.5130990220918287,
+    "precision": 0.580458233039137,
+    "recall": 0.1319217911052578,
+    "f1": 0.21498382090734994,
     "threshold": 0.5,
-    "tp": 7290,
-    "fp": 4667,
-    "tn": 141524,
-    "fn": 42065,
-    "expected_cost": 2126585000.0
+    "tp": 6511,
+    "fp": 4706,
+    "tn": 141485,
+    "fn": 42844,
+    "expected_cost": 2165730000.0
   },
   "threshold_tuning": {
-    "optimal_threshold": 0.095,
-    "optimal_cost": 686030000.0,
-    "default_threshold_0_5_cost": 2071250000.0,
-    "cost_savings": 1385220000.0,
-    "tp": 47803,
-    "fp": 121686,
-    "tn": 24505,
-    "fn": 1552
+    "optimal_threshold": 0.09,
+    "optimal_cost": 687350000.0,
+    "default_threshold_0_5_cost": 2120130000.0,
+    "cost_savings": 1432780000.0,
+    "tp": 48115,
+    "fp": 125070,
+    "tn": 21121,
+    "fn": 1240
   },
-  "optimal_threshold": 0.095,
+  "optimal_threshold": 0.09,
   "test_metrics": {
     "threshold_0_5": {
-      "roc_auc": 0.7195324955602376,
-      "pr_auc": 0.4041291447502321,
-      "brier_score": 0.14943742095770407,
-      "log_loss": 0.4634741933050728,
-      "precision": 0.5182323110359817,
-      "recall": 0.1572737266397948,
-      "f1": 0.24131339255594286,
+      "roc_auc": 0.716404988374086,
+      "pr_auc": 0.3880710313388266,
+      "brier_score": 0.15058034617445173,
+      "log_loss": 0.46628535680717154,
+      "precision": 0.5003322259136213,
+      "recall": 0.1471601319164529,
+      "f1": 0.22742803209060877,
       "threshold": 0.5,
-      "tp": 6438,
-      "fp": 5985,
-      "tn": 148626,
-      "fn": 34497,
-      "expected_cost": 1754775000.0
+      "tp": 6024,
+      "fp": 6016,
+      "tn": 148595,
+      "fn": 34911,
+      "expected_cost": 1775630000.0
     },
     "optimal_threshold": {
-      "roc_auc": 0.7195324955602376,
-      "pr_auc": 0.4041291447502321,
-      "brier_score": 0.14943742095770407,
-      "log_loss": 0.4634741933050728,
-      "precision": 0.24106218964873288,
-      "recall": 0.9617930866007084,
-      "f1": 0.3855026486110703,
-      "threshold": 0.095,
-      "tp": 39371,
-      "fp": 123952,
-      "tn": 30659,
-      "fn": 1564,
-      "expected_cost": 697960000.0
+      "roc_auc": 0.716404988374086,
+      "pr_auc": 0.3880710313388266,
+      "brier_score": 0.15058034617445173,
+      "log_loss": 0.46628535680717154,
+      "precision": 0.237044294949157,
+      "recall": 0.9692439232930256,
+      "f1": 0.3809267784535771,
+      "threshold": 0.09,
+      "tp": 39676,
+      "fp": 127702,
+      "tn": 26909,
+      "fn": 1259,
+      "expected_cost": 701460000.0
     }
   },
   "shap_top_features": [
     {
       "feature": "int_rate",
-      "mean_abs_shap": 0.385988723308767
+      "mean_abs_shap": 0.3790015379924992
     },
     {
       "feature": "term_ 36 months",
-      "mean_abs_shap": 0.20471536791092645
+      "mean_abs_shap": 0.1947397417688835
     },
     {
       "feature": "acc_open_past_24mths",
-      "mean_abs_shap": 0.11959360861469219
+      "mean_abs_shap": 0.12050645376677575
     },
     {
       "feature": "dti",
-      "mean_abs_shap": 0.1043924793946937
+      "mean_abs_shap": 0.1042344793621318
     },
     {
       "feature": "loan_to_income",
-      "mean_abs_shap": 0.09452808212138945
+      "mean_abs_shap": 0.09575097040610704
     },
     {
       "feature": "grade_A",
-      "mean_abs_shap": 0.07405372083477829
+      "mean_abs_shap": 0.08114254199318131
     },
     {
       "feature": "home_ownership_RENT",
-      "mean_abs_shap": 0.05701625511710706
-    },
-    {
-      "feature": "avg_cur_bal",
-      "mean_abs_shap": 0.049123886398965935
+      "mean_abs_shap": 0.05708664571917184
     },
     {
       "feature": "total_bc_limit",
-      "mean_abs_shap": 0.04906242110893686
-    },
-    {
-      "feature": "grade_B",
-      "mean_abs_shap": 0.048178173163100114
-    },
-    {
-      "feature": "percent_bc_gt_75",
-      "mean_abs_shap": 0.04726614483382434
+      "mean_abs_shap": 0.04932258946269523
     },
     {
       "feature": "mo_sin_old_rev_tl_op",
-      "mean_abs_shap": 0.04601972566518937
+      "mean_abs_shap": 0.047234456853169474
     },
     {
-      "feature": "emp_length_MISSING",
-      "mean_abs_shap": 0.0413769691522136
+      "feature": "percent_bc_gt_75",
+      "mean_abs_shap": 0.046878152997981135
     },
     {
-      "feature": "sub_grade_infrequent_sklearn",
-      "mean_abs_shap": 0.03941218996340256
+      "feature": "grade_B",
+      "mean_abs_shap": 0.045812639453458
+    },
+    {
+      "feature": "avg_cur_bal",
+      "mean_abs_shap": 0.04553594688500508
     },
     {
       "feature": "mort_acc",
-      "mean_abs_shap": 0.039108363881018356
+      "mean_abs_shap": 0.04241966265255026
+    },
+    {
+      "feature": "emp_length_MISSING",
+      "mean_abs_shap": 0.04065748602403438
+    },
+    {
+      "feature": "term_ 60 months",
+      "mean_abs_shap": 0.039925390925997985
     }
   ],
   "feature_names": [
@@ -257,7 +257,6 @@
     "sec_app_collections_12_mths_ex_med",
     "sec_app_mths_since_last_major_derog",
     "deferral_term",
-    "orig_projected_additional_accrued_interest",
     "loan_to_income",
     "engineered_dti",
     "engineered_credit_util",
@@ -311,7 +310,6 @@
     "verification_status_Not Verified",
     "verification_status_Source Verified",
     "verification_status_Verified",
-    "pymnt_plan_n",
     "purpose_car",
     "purpose_credit_card",
     "purpose_debt_consolidation",
@@ -352,26 +350,6 @@
     "application_type_Joint App",
     "verification_status_joint_MISSING",
     "verification_status_joint_Not Verified",
-    "payment_plan_start_date_Apr-2018",
-    "payment_plan_start_date_Aug-2017",
-    "payment_plan_start_date_Aug-2018",
-    "payment_plan_start_date_Dec-2017",
-    "payment_plan_start_date_Feb-2018",
-    "payment_plan_start_date_Jan-2018",
-    "payment_plan_start_date_Jul-2017",
-    "payment_plan_start_date_Jul-2018",
-    "payment_plan_start_date_Jun-2017",
-    "payment_plan_start_date_Jun-2018",
-    "payment_plan_start_date_MISSING",
-    "payment_plan_start_date_Mar-2018",
-    "payment_plan_start_date_May-2017",
-    "payment_plan_start_date_May-2018",
-    "payment_plan_start_date_Nov-2017",
-    "payment_plan_start_date_Oct-2017",
-    "payment_plan_start_date_Oct-2018",
-    "payment_plan_start_date_Sep-2017",
-    "payment_plan_start_date_Sep-2018",
-    "payment_plan_start_date_infrequent_sklearn",
     "disbursement_method_Cash",
     "disbursement_method_DirectPay"
   ],
@@ -465,7 +443,6 @@
     "sec_app_collections_12_mths_ex_med",
     "sec_app_mths_since_last_major_derog",
     "deferral_term",
-    "orig_projected_additional_accrued_interest",
     "loan_to_income",
     "engineered_dti",
     "engineered_credit_util"
@@ -477,13 +454,11 @@
     "emp_length",
     "home_ownership",
     "verification_status",
-    "pymnt_plan",
     "purpose",
     "addr_state",
     "initial_list_status",
     "application_type",
     "verification_status_joint",
-    "payment_plan_start_date",
     "disbursement_method"
   ]
 }

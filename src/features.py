@@ -37,6 +37,7 @@ LEAKAGE_PREFIXES: tuple[str, ...] = (
     "hardship_",
     "debt_settlement_",
     "settlement_",
+    "payment_plan_",
 )
 
 LEAKAGE_COLS: frozenset[str] = frozenset(
@@ -50,6 +51,8 @@ LEAKAGE_COLS: frozenset[str] = frozenset(
         "total_rec_prncp",
         "total_rec_int",
         "total_rec_late_fee",
+        "orig_projected_additional_accrued_interest",
+        "pymnt_plan",
     }
 )
 
